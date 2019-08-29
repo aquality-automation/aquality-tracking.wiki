@@ -1,5 +1,6 @@
 * [Home](https://github.com/aquality-automation/aquality-tracking/wiki)
 * [Installation](https://github.com/aquality-automation/aquality-tracking/wiki/Installation)
+* [Use Cases](https://github.com/aquality-automation/aquality-tracking/wiki/Use-Cases)
 * [User Guide](https://github.com/aquality-automation/aquality-tracking/wiki/User-Guide)
   * [Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Permissions)
     * [Global Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Global-Permissions)
