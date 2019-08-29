@@ -6,7 +6,7 @@
 1. Menu Bar > User Name > Administration
 1. Side Bar > Resolutions
 
-## Resolutions Page
+## What is it?
 Resolution - definition of cause of the failed or not executed test. Consists of Name and Color. Color will be used to define is this test flacky or not.
 
 There are 5 colors for resolutions:
@@ -23,6 +23,7 @@ The Resolutions Table always includes 5 global resolutions. **These resolutions 
 1. **Test Issue** (Warning)
 1. **Test Design Issue** (Warning)
 
+## Resolutions Page
 * Select Project - Autocomplete Field with available Projects. Select the project for Resolutions editing.
 * To create Resolutions click Row with Plus.
 * Resolutions can be edited inline
