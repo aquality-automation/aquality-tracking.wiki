@@ -13,6 +13,7 @@
     * [Project API Token](https://github.com/aquality-automation/aquality-tracking/wiki/Project-API-Token)
   * Project
     * [Projects List](https://github.com/aquality-automation/aquality-tracking/wiki/Projects-List)
+    * [Create Project](https://github.com/aquality-automation/aquality-tracking/wiki/Create-Project)
     * [Project View](https://github.com/aquality-automation/aquality-tracking/wiki/Project-View)
     * [Test Run List](https://github.com/aquality-automation/aquality-tracking/wiki/Test-Run-List)
     * [Test Run View](https://github.com/aquality-automation/aquality-tracking/wiki/Test-Run-View)
