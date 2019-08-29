@@ -1,10 +1,10 @@
 * [Home](https://github.com/aquality-automation/aquality-tracking/wiki)
 * [Installation](https://github.com/aquality-automation/aquality-tracking/wiki/Installation)
 * [User Guide](https://github.com/aquality-automation/aquality-tracking/wiki/User-Guide)
-  * Permissions
+  * [Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Permissions)
     * [Global Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Global-Permissions)
     * [Local Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Local-Permissions)
-  * Settings
+  * Settings(https://github.com/aquality-automation/aquality-tracking/wiki/Settings)
     * [Application Settings](https://github.com/aquality-automation/aquality-tracking/wiki/Application-Settings)
     * [Users](https://github.com/aquality-automation/aquality-tracking/wiki/Users)
     * [Project Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Project-Permissions)
