@@ -1,5 +1,5 @@
 ## Permissions
-* **View:** Global Admin, Coordinator, Auditor
+* **View:** Viewer
 * **Edit:** Global Admin, Coordinator
 
 ## How to Open
