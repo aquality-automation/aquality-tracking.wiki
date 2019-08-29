@@ -1,5 +1,4 @@
 # Aquality Tracking
-Here is you can find  docker compose that will start your **Aquality Tracking**.
 **Before we start, make sure you have [docker](https://www.docker.com) installed.**
 
 You can configure MySQL DB password, port as well as tomcat port using `/.env` file.
