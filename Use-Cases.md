@@ -1,4 +1,4 @@
-## Review failures takes to much time
+## Failures review  takes to much time
 > We have about 1000 test and every test run 5% of these tests are failed, so every test run we need to review about 50 failures, it takes to much time...
 
 Each time when you imported test results to the Aquality Tracking it will try to find similar failures of this test and if result will be found the [Resolution](https://github.com/aquality-automation/aquality-tracking/wiki/Project-Resolutions) and issue will be set automatically.  
