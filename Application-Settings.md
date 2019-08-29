@@ -27,6 +27,6 @@ This section is visible only when LDAP Authorization Enabled. Fill all fields to
 > %FirstName% - Full First Name
 > %LastName% - Full Last Name
 * Email Notifications - Enable/Disable Email Notifications
-* SMTP settings - Fields are shown only if Email Notifications Enabled (Fill all fields to be able to send Test Run Reports and Audit notifications.)
+* SMTP settings - Fields are shown only if Email Notifications Enabled (Fill all fields to be able to send [Test Run Reports](https://github.com/aquality-automation/aquality-tracking/wiki/Test-Run-View) and [Audit notifications](https://github.com/aquality-automation/aquality-tracking/wiki/Audit-Notifications).)
 * Save button to save this section
 
