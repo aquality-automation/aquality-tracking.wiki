@@ -1,6 +1,8 @@
 * [Home](https://github.com/aquality-automation/aquality-tracking/wiki)
 * [Installation](https://github.com/aquality-automation/aquality-tracking/wiki/Installation)
 * [User Guide](https://github.com/aquality-automation/aquality-tracking/wiki/User-Guide)
+  * Permissions
+    * [Global Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Global-Permissions)
   * Settings
     * [Application Settings](https://github.com/aquality-automation/aquality-tracking/wiki/Application-Settings)
     * [Users](https://github.com/aquality-automation/aquality-tracking/wiki/Users)
