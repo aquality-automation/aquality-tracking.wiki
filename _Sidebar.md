@@ -4,7 +4,7 @@
   * [Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Permissions)
     * [Global Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Global-Permissions)
     * [Local Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Local-Permissions)
-  * Settings(https://github.com/aquality-automation/aquality-tracking/wiki/Settings)
+  * [Settings](https://github.com/aquality-automation/aquality-tracking/wiki/Settings)
     * [Application Settings](https://github.com/aquality-automation/aquality-tracking/wiki/Application-Settings)
     * [Users](https://github.com/aquality-automation/aquality-tracking/wiki/Users)
     * [Project Permissions](https://github.com/aquality-automation/aquality-tracking/wiki/Project-Permissions)
