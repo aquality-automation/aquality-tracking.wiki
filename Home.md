@@ -9,7 +9,7 @@ Answer these 6 questions to understand if you need Aquality Tracking for your pr
 1. Do you tracking Result for each test separately?
 1. Do you evaluate the quality of your Automation project?
 
-If you answered yes for at least 3 questions folow the Use Cases page to see how The Aquality Tracking can help you.
+If you answered yes for at least 3 questions folow [the Use Cases page](https://github.com/aquality-automation/aquality-tracking/wiki/Use-Case) to see how The Aquality Tracking can help you.
 
 More Information about the application you can find below:
 
