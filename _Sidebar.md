@@ -12,7 +12,7 @@
     * [Project Resolutions](https://github.com/aquality-automation/aquality-tracking/wiki/Project-Resolutions)
     * [Project Unique Body Patterns](https://github.com/aquality-automation/aquality-tracking/wiki/Project-Unique-Body-Patterns)
     * [Project API Token](https://github.com/aquality-automation/aquality-tracking/wiki/Project-API-Token)
-  * Project
+  * [Project](https://github.com/aquality-automation/aquality-tracking/wiki/Project)
     * [Projects List](https://github.com/aquality-automation/aquality-tracking/wiki/Projects-List)
     * [Create Project](https://github.com/aquality-automation/aquality-tracking/wiki/Create-Project)
     * [Project View](https://github.com/aquality-automation/aquality-tracking/wiki/Project-View)
