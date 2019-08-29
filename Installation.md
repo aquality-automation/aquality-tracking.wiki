@@ -10,9 +10,6 @@ If you need to update Aquality Tracking to the latest version just click **updat
 
 If you need to stop Aquality Tracking just click **update.sh** (or **update.bat**).
 
-## System structure
-![ProjectStructure](ProjectStructure.png)
-
 ### Services:
 1. MySQL
     The MySQL service will be started first. You can to connect to it using port and password you specified in `/.env` file.
