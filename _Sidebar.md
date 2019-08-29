@@ -20,3 +20,4 @@
     * [Suite List](https://github.com/aquality-automation/aquality-tracking/wiki/Suite-List)
     * [Suite Matrix](https://github.com/aquality-automation/aquality-tracking/wiki/Suite-Matrix)
     * [Import](https://github.com/aquality-automation/aquality-tracking/wiki/Import)
+  * [Audit](https://github.com/aquality-automation/aquality-tracking/wiki/Audit)
