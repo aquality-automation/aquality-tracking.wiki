@@ -1,9 +1,6 @@
-Projects List
-
 ## Permissions: 
-* **View:** Global Admin
-* **Edit:** Global Admin
+* **View:** Global Admin, Coordinator, Auditor
+* **Edit:** Global Admin, Coordinator
 
 ## How to Open
 1. Menu Bar > Projects
-1. Side Bar > Application Settings
