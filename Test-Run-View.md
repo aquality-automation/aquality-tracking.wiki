@@ -10,6 +10,12 @@
 * Compare With - navigation to [Compare Test Runs](https://github.com/aquality-automation/aquality-tracking/wiki/Compare-Test-Runs)
   * Previous Test Run
   * Select Test Run ...
+* Search by Fail Reason in project
+  * Open header by clicking on 'V' symbol
+  * Input fail reason, part of fail reason or regular expression of fail reason
+  * Click on (.*) if you entered regular expression
+  * Choose limit of results
+  * Click Search
 
 ## Graphs
 * Status rate of tests
@@ -21,6 +27,7 @@
 * Bulk change - possibility to set Resolution, Assignee and Comment for several test results in one click
   * Select necessary test results
   * Set values in the appeared row under filters
+* Double click on Fail Reason cell will expand fail reason
 * Export to CSV - save current results from the table as .*csv file
 * Open [Test Result View](https://github.com/aquality-automation/aquality-tracking/wiki/Test-Result-View) by clicking on a row
 * Resolution column - set resolution for failed test result
