@@ -5,6 +5,10 @@
 ## How to Open
 1. Menu Bar > Test Runs
 
+##Graph - status rate of test by test runs
+* Test statuses: Failed, Passed, Not Executed, In Progress, Pending
+* You can click on a status label to remove\add this status from the graph
+
 ## Actions
 * Results As CSV - saving results of all tests from all test runs as *.csv file
 * Suite Matrix - navigation to [Suite Matrix](https://github.com/aquality-automation/aquality-tracking/wiki/Suite-Matrix)
