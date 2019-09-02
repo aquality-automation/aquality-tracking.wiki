@@ -5,7 +5,7 @@
 ## How to Open
 1. Menu Bar > Test Runs
 
-##Graph - status rate of test by test runs
+## Graph - status rate of test by test runs
 * Test statuses: Failed, Passed, Not Executed, In Progress, Pending
 * You can click on a status label to remove\add this status from the graph
 
