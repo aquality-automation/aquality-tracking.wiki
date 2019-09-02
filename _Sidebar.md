@@ -18,6 +18,7 @@
     * [Project View](https://github.com/aquality-automation/aquality-tracking/wiki/Project-View)
     * [Test Run List](https://github.com/aquality-automation/aquality-tracking/wiki/Test-Run-List)
     * [Test Run View](https://github.com/aquality-automation/aquality-tracking/wiki/Test-Run-View)
+    * [PDF Report](https://github.com/aquality-automation/aquality-tracking/wiki/PDF-Report)
     * [Result Searcher](https://github.com/aquality-automation/aquality-tracking/wiki/Result-Searcher)
     * [Compare Test Runs](https://github.com/aquality-automation/aquality-tracking/wiki/Compare-Test-Runs)
     * [Test Result View](https://github.com/aquality-automation/aquality-tracking/wiki/Test-Result-View)
