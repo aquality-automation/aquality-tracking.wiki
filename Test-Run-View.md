@@ -11,7 +11,7 @@
   * Previous Test Run
   * Select Test Run ...
 * Search by Fail Reason in project
-  * Open header by clicking on 'V' symbol
+  * Open header by clicking on 'V' symbol OR by Right click on Fail Reason in the Results table 
   * Input fail reason, part of fail reason or regular expression of fail reason
   * Click on (.*) if you entered regular expression
   * Choose limit of results
