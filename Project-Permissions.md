@@ -1,6 +1,6 @@
 ## Permissions: 
-* **View:** Global Admin, Coordinator, Project Admin
-* **Edit:** Global Admin, Coordinator, Project Admin
+* **View:** Global Admin, Coordinator, Project Admin, Project Manager
+* **Edit:** Global Admin, Coordinator, Project Admin, Project Manager
 
 ## How to Open
 1. Menu Bar > User Name > Administration
