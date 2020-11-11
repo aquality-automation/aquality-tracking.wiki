@@ -3,7 +3,7 @@
 * **Edit:** Global Admin
 
 ## How to Open
-1. Menu Bar > User Name > Administration
+1. Menu Bar > Gear > Administration
 1. Side Bar > Users
 
 ## Users Table
