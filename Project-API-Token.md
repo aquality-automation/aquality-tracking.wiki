@@ -3,7 +3,7 @@
 * **Edit:** Global Admin, Coordinator, Project Admin, Project Manager
 
 ## How to Open
-1. Menu Bar > User Name > Administration
+1. Menu Bar > Gear > Administration
 1. Side Bar > API Token
 
 ## What is it?
