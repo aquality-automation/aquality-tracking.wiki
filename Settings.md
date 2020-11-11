@@ -3,7 +3,7 @@
 * **Edit:** Global Admin, Coordinator, Project Admin, Project Manager
 
 ## How to Open
-Menu Bar > User Name > Administration
+Menu Bar > Gear > Administration
 
 ## Settings Page
 Use side bar to manage Application or Project
