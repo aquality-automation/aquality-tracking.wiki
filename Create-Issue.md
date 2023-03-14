@@ -2,7 +2,7 @@
 Issues and assignments management gives more visibility to the
 team and helps to track the progress of the project. It is possible to create issues and assign them to the test results. The team members can track the progress of the issues and see how many tests are affected by the issue. Issue can be assigned automatically to the test using Regex pattern.
 
-## How to create an Issue to existing tests?
+## How to create an Issue?
 1. Open the issues tab
 2. Click Create Issue
 3. Specify title, description, resolution, regular expression, and assignee and click create
