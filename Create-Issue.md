@@ -8,7 +8,7 @@ team and helps to track the progress of the project. It is possible to create is
 3. Specify title, description, resolution, regular expression, and assignee and click create
 <img width="1260" alt="image" src="https://user-images.githubusercontent.com/110230000/225012270-c6d2761f-a7e8-4933-94b0-97a247aea4da.png">
 
-## How to assign Issue?
+## How to assign an Issue to existing tests?
 1. Open the issue
 2. Click on Save and Assign
 ![image](https://user-images.githubusercontent.com/110230000/225012987-017b12a3-de20-43a3-98e4-63407a66a2ff.png)
