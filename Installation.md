@@ -14,8 +14,12 @@ If you need to stop Aquality Tracking just click **stop.sh** (or **stop.bat**).
 A fresh local database already contains an administrator:
 - username: `admin`
 - password: `123456`
+
 Open the application in the browser on the Tomcat port from `.env` and sign in with these credentials.
-The same password is used when an administrator resets another user's password. See [Users](https://github.com/aquality-automation/aquality-tracking/wiki/Users).
+The same password is used when an administrator resets another user's password. 
+
+> ⚠️ **Change this password right after the first login.** The default credentials are public. If the instance is reachable from outside your machine (for example, deployed on a server), leaving them unchanged gives anyone full administrator access.
+To change the password see [Users](https://github.com/aquality-automation/aquality-tracking/wiki/Users).
 
 ### Services:
 1. MySQL
