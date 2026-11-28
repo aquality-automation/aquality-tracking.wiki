@@ -10,6 +10,13 @@ If you need to update Aquality Tracking to the latest version just click **updat
 
 If you need to stop Aquality Tracking just click **stop.sh** (or **stop.bat**).
 
+### First login
+A fresh local database already contains an administrator:
+- username: `admin`
+- password: `123456`
+Open the application in the browser on the Tomcat port from `.env` and sign in with these credentials.
+The same password is used when an administrator resets another user's password. See [Users](https://github.com/aquality-automation/aquality-tracking/wiki/Users).
+
 ### Services:
 1. MySQL
     The MySQL service will be started first. You can to connect to it using port and password you specified in `/.env` file.
